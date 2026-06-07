@@ -1,0 +1,2 @@
+Fine-Tuning: https://huggingface.co/dzuladj/Gemma4-E2B-fine-tuned-alpaca
+GRPO: https://huggingface.co/dzuladj/gemma4-grpo-merged-alpaca
